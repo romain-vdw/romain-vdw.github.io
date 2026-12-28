@@ -49,8 +49,12 @@
     "icon": "dashboard",
     "links": [
       {
+        "name": "BMC",
+        "url": "https://bmc.rom1.be"
+      },
+      {
         "name": "Proxmox VE",
-        "url": "https://pve.rom1.be"
+        "url": "https://pve01.rom1.be"
       },
       {
         "name": "Nginx Proxy Manager",
@@ -67,6 +71,10 @@
       {
         "name": "CubeCoders AMP",
         "url": "https://amp.rom1.be"
+      },
+      {
+        "name": "Garage",
+        "url": "https://garage.rom1.be"
       }
     ]
   },
